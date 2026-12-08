@@ -1,1 +1,1 @@
-Une taverne remplie de monde qui demande à être servis en ligne droite.
+Une taverne remplie de monde avec un long couloir
