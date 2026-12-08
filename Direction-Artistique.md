@@ -1,4 +1,4 @@
-la direction artistique de noelia
+Le jeu sera illustrer par une DA cartoon fantaisie avec un eclairage realiste.
 
 ## Référence
 
