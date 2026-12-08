@@ -10,5 +10,7 @@
 
 6. [3C](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/3C)
 
-7. [Level Design](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Level-design)
+7. [UI](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/UI)
+
+8. [Level Design](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Level-design)
 
