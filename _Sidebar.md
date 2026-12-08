@@ -6,3 +6,5 @@
 
 4. [Système de jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Syst%C3%A8me-de-jeu)
 
+5. [But Et Objectifs](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/But-et-Objectifs)
+
