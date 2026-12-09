@@ -2,10 +2,6 @@
 
 amener la commande au client sans trébucher.
 
-perdre de la bière en faisant de trop gros mouvements réduit le score
-
-le jeu va de plus en plus vite.
-
 # Objectifs
 
 Amener un ensemble de bières commandé à des clients tout en esquivant différents obstacles se dirigeant vers le joueur. 
