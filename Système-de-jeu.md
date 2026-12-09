@@ -35,7 +35,7 @@ Phase 3: Lorsque les deux premières étapes sont passées, le personnage se met
 
 ### Vitesse de jet D’objets : 
 
-###Mécanique 
+### Mécanique 
 
 Le gameplay repose sur une boucle simple  course -> esquives d'objet -> fin 
 
