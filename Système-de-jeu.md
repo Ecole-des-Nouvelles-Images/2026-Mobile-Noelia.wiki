@@ -2,13 +2,13 @@
 
 La vitesse de déplacement est de **5 unité/secondes**.
 
-cette vitesse est multiplier soit** 0.016, 0.0333 ou 0.0083** (en fonction du nombre de fps) * **1**.
+cette vitesse est multiplier soit **0.016, 0.0333 ou 0.0083** (en fonction du nombre de fps) * **1**.
 
 avec une **limitation de vitesse a 100**.
 
 ### Bière 
 
-Le joueur** possède un plateau remplis de choppe de bière** qui devra **servir a des clients** tout en **esquivant les clients agités** sur la route. Le joueur peut **perdre de la bière **en se faisant **toucher par des jets d’objets** et **ne peut pas récupérer de la bière sur le chemin**.
+Le joueur **possède un plateau remplis de choppe de bière** qui devra **servir a des clients** tout en **esquivant les clients agités** sur la route. Le joueur peut **perdre de la bière** en se faisant **toucher par des jets d’objets** et **ne peut pas récupérer de la bière sur le chemin**.
 
 Si le joueur fait **trop de mouvement**, il peut se retrouver à **perdre de la bière**. 
 
@@ -24,7 +24,7 @@ si le joueur se fait toucher par un objet il perd 33%.
 
 ### Scoring 
 
-le scoring va être** basé sur le pourcentage de bière restante** du joueur + **un multiplicateur d'objets esquivés** qui se crée à partir de 2 objets esquivés (qui peut être brisé si le joueur se prend un coup) et **gardera en compte le nombre du multiplicateur existant** a la fin de la partie. 
+le scoring va être **basé sur le pourcentage de bière restante** du joueur + **un multiplicateur d'objets esquivés** qui se crée à partir de 2 objets esquivés (qui peut être brisé si le joueur se prend un coup) et **gardera en compte le nombre du multiplicateur existant** a la fin de la partie. 
 
 ### Vitesse de jet D’objets : A venir
 
