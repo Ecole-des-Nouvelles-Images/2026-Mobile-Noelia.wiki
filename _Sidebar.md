@@ -6,11 +6,11 @@
 
 4. [Univers et lore](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Univers,-Lore)
 
-5. [Système de jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Syst%C3%A8me-de-jeu)
+5. [3C](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/3C)
 
-6. [But Et Objectifs](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/But-et-Objectifs)
+6. [Système de jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Syst%C3%A8me-de-jeu)
 
-7. [3C](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/3C)
+7. [But Et Objectifs](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/But-et-Objectifs)
 
 8. [UI](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/UI)
 
