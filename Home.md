@@ -2,9 +2,9 @@
 
 La taverne de roger est un auto-runner qui se joue à 1 joueur. Le joueur incarne un serveur dans une taverne et doit servir des clients.
 
-**Genre**: runner
+**Genre** : runner
 
-**Support**: Mobile 
+**Support** : Mobile 
 
 **Nombres de joueurs** : 1 joueur
 
@@ -12,5 +12,5 @@ La taverne de roger est un auto-runner qui se joue à 1 joueur. Le joueur incarn
 
 **Développer/ Game designer** : Jordan NAVAL 
 
-**Artist**: Alexis Taverdet, Tom Goret
+**Artist** : Alexis Taverdet, Tom Goret
 
