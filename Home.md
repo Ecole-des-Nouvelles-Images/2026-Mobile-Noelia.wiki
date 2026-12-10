@@ -2,7 +2,7 @@
 
 La taverne de roger est un auto-runner qui se joue à 1 joueur. Le joueur incarne un serveur dans une taverne et doit servir des clients.
 
-**Genre** : runner
+**Genre** : auto-runner
 
 **Support** : Mobile 
 
