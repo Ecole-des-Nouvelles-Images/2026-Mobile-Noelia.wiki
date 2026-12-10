@@ -1,3 +1,2 @@
-La taverne a Roger est un runner / Dodging game melangant reflexe et mouvement a travers un gameplay rapide et intense. Seul face un decor qui defile a toute allure et des obstacle arrivant de tout les coté, le joueurs devra se surpasser et garder son calme tout en apprenant de ses arreurs afin d'arriver a ses fins.
+Les intentions sont de proposer une expérience nerveuse et rapide dans lequel. mélangeant reflexe et mouvement a travers un gameplay rapide et intense.
 
-Les intentions sont de proposer une aventure immersive dans lequel le joueur pourra se projeter et s'accrocher afin de dépasser ses propre limite et battre des records.
