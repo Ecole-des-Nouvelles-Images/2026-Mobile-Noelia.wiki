@@ -12,5 +12,5 @@ La taverne de roger est un auto-runner qui se joue à 1 joueur. Le joueur incarn
 
 **Développer/ Game designer** : Jordan NAVAL 
 
-**Artist **: Alexis Taverdet, Tom Goret
+**Artist**: Alexis Taverdet, Tom Goret
 
