@@ -1,8 +1,8 @@
-## But
+# But
 
 Réussir à livrer sa commande jusqu'au client en traversant une taverne chaotique, tout en préservant un maximum de bières sur son plateau.
 
-## Objectifs
+# Objectifs
 
 - Traverser le couloir de la taverne en évitant les projectiles lancés par les clients.
 - Maîtriser ses déplacements grâce au gyroscope pour esquiver les obstacles sans perdre inutilement de bière.
