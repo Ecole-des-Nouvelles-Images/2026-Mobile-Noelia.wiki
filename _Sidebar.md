@@ -4,13 +4,15 @@
 
 3. [Direction Artistique](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Direction-Artistique)
 
-4. [Système de jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Syst%C3%A8me-de-jeu)
+4. Univers et lore](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Univers,-Lore)
 
-5. [But Et Objectifs](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/But-et-Objectifs)
+5. [Système de jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Syst%C3%A8me-de-jeu)
 
-6. [3C](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/3C)
+6. [But Et Objectifs](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/But-et-Objectifs)
 
-7. [UI](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/UI)
+7. [3C](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/3C)
 
-8. [Level Design](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Level-design)
+8. [UI](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/UI)
+
+9. [Level Design](https://github.com/Ecole-des-Nouvelles-Images/2026-Mobile-Noelia/wiki/Level-design)
 
